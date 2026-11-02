@@ -1,7 +1,7 @@
 # encoding: utf-8
 ---
 name: "yuling.pop"
-version: "20260718"
+version: "20261024"
 sort: original
 columns:
   - text
@@ -91,7 +91,7 @@ columns:
 味	dle
 眼	dme
 唄	dne
-啥	dno
+吃饭	dno
 吹	dta
 而且	dve
 需	dye
@@ -176,11 +176,13 @@ columns:
 转	mcu
 或	mgi
 發	mgu
-慢慢	mho
+慢慢	mh
+慢	mho
 爲什麽	mji
 怀疑	mli
 东	mna
 懂得	mqu
+劈	msa
 情	mse
 展	mso
 有没有	mve
@@ -205,7 +207,6 @@ columns:
 令	nto
 因	nwa
 少	nxe
-当	nxo
 醒	nye
 全部	nyu
 學	pbi
@@ -214,8 +215,8 @@ columns:
 毁灭	pgo
 忽略	pko
 兒子	ppi
-周	pso
-鼠标	pvu
+确	pso
+鼠标	pvi
 花	qji
 共同	qlo
 藏	qme
@@ -224,6 +225,7 @@ columns:
 获得	qwu
 讓	rco
 記得	rcu
+訴	rdu
 进	rjo
 話	rle
 證明	rme
@@ -249,6 +251,7 @@ columns:
 喜歡	sva
 龙	sye
 接	tbu
+拼	tci
 拆	tdu
 良好	tgi
 為什麼	tja
@@ -271,9 +274,11 @@ columns:
 浪	vte
 泳	vti
 決定	vvi
+变	vyo
 记得	wcu
 语言	wfa
 利	wha
+獲	wko
 话	wle
 认为	wnu
 谋	wqu

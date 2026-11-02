@@ -1,7 +1,7 @@
 # encoding: utf-8
 ---
 name: "yuling.roots"
-version: "20260718"
+version: "20261024"
 sort: original
 columns:
   - text
@@ -174,7 +174,7 @@ columns:
 + wu = 戊	/lmm
 + xi = 心	/lmm
 + yi = 弋	/lmm
-+ a = 僉	/lmn
++ a = 僉⺌	/lmn
 + be = 貝	/lmn
 + e = 人	/lmn
 + he = 合	/lmn
@@ -185,7 +185,7 @@ columns:
 + vi = 自	/lmn
 + we = 囗	/lmn
 + wu = 兀	/lmn
-+ xa = 小⺌	/lmn
++ xa = 小	/lmn
 + yo = 酉	/lmn
 + a = 勹巴	/lmp
 + ba = 灬	/lmp

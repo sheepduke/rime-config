@@ -1,7 +1,7 @@
 # encoding: utf-8
 ---
 name: "yuling.quick"
-version: "20260718"
+version: "20261024"
 sort: original
 columns:
   - text
@@ -169,7 +169,6 @@ columns:
 公司	lg
 房子	lh
 同学	lj
-腡	lk
 朋友	ll
 毛病	lm
 欲望	ln
@@ -316,7 +315,6 @@ columns:
 里面	xl
 標準	xn
 样子	xr
-朮	xt
 极端	xw
 習慣	xx
 絶對	yb
@@ -392,9 +390,9 @@ columns:
 𬘩	cls
 缜	clv
 閭	cmd
-鍼	cmf
+鈁	cmf
 鈍	cmj
-鷳	cml
+鍰	cml
 閎	cmm
 闑	cmn
 绂	cmq
@@ -548,7 +546,7 @@ columns:
 謇	kql
 至少	kve
 徂	kvk
-韝	kwd
+韍	kwd
 窀	kxm
 窵	kxs
 徛	kyh
@@ -586,6 +584,7 @@ columns:
 賤	nbm
 篱	nhj
 佘	nhs
+迕	nlw
 饘	nsj
 饢	nsl
 歅	nst
@@ -692,7 +691,7 @@ columns:
 嵋	ssm
 崙	ssn
 㠓	ssq
-巘	ssr
+崍	ssr
 櫫	sss
 嵊	ssw
 魢	syc
@@ -702,7 +701,7 @@ columns:
 䲁	sym
 鰮	syn
 鮈	syp
-鮜	syr
+鮎	syr
 鱚	sys
 鱂	syw
 捱	tfs

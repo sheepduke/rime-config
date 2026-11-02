@@ -1,11 +1,11 @@
 # encoding: utf-8
 #
 # 宇浩·靈明
-# 版本: 20260718
+# 版本: 20261024
 #
 ---
 name: "yuling"
-version: "20260718"
+version: "20261024"
 sort: original
 import_tables:
   # 以下是灵明自定义码

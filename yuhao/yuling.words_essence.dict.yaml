@@ -1,7 +1,7 @@
 # encoding: utf-8
 ---
 name: "yuling.words_essence"
-version: "20260718"
+version: "20261024"
 sort: original
 columns:
   - text
@@ -937,7 +937,7 @@ columns:
 而言	dra
 内心	lnmx
 內心	ljmx
-一步	flnx
+一步	flna
 人員	ndnb
 人员	ndcb
 讀書	rsbs

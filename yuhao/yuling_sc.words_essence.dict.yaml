@@ -1,7 +1,7 @@
 # encoding: utf-8
 ---
 name: "yuling_sc.words_essence"
-version: "20260718"
+version: "20261024"
 sort: original
 columns:
   - text
@@ -594,7 +594,7 @@ columns:
 收入	jjjr
 而言	dra
 内心	lnmx
-一步	flnx
+一步	flna
 人员	ndcb
 读书	wlww
 爱情	mbms
