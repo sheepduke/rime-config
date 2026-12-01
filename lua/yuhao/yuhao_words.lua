@@ -57,9 +57,6 @@ this.yuling = [[
 這樣
 輸入法
 今天
-朱宇浩
-宇浩
-中華人民共和國
 ]]
 
 return this

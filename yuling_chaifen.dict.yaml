@@ -4,7 +4,7 @@
 # 靈明·全漢字拆分表
 # 官方拆分表
 # 朱宇浩 發明
-# 版本 20261024
+# 版本 20261121
 
 # 介紹：
 # 本拆分表包含CJK基本區、CJK擴展A至H區、部首區、兼容區、筆畫區所有漢字的全漢字拆分。
@@ -21,7 +21,7 @@
 
 ---
 name: "yuling_chaifen"
-version: 20261024
+version: 20261121
 sort: original
 columns:
   - text
@@ -53647,7 +53647,7 @@ columns:
 𡐺	[土艹勹缶,SQPK,Su-Qi-Pa-Kfo,,,CJK-B,2143A]
 𡐻	[土矢口日,SKDH,Su-Ksi-Do-Hri,,,CJK-B,2143B]
 𡐼	[爪火火土,MPPS,Ma-Po-Po-Su,,,CJK-B,2143C]
-𡐽	[土艹七...木,SQMX,Su-Qi-Mi-Xu,,,CJK-B,2143D]
+𡐽	[土艹亠...朩,SQJX,Su-Qi-Jo-Xu,,,CJK-B,2143D]
 𡐾	[土扌日...龰,STHL,Su-To-Hri-Lvi,,,CJK-B,2143E]
 𡐿	[土土{南心}辶,SSRW,Su-Su-Ro-Wo,dā_da,,CJK-B,2143F]
 𡑀	[木乂乂...土,XBBS,Xu-Bi-Bi-Su,yě_shù,,CJK-B,21440]
@@ -63413,7 +63413,7 @@ columns:
 𣩠	[一夕其斤,FLQD,Fi-Lxi-Qki-Dji,sì,,CJK-B,23A60]
 𣩡	[一夕日...又,FLHQ,Fi-Lxi-Hri-Qo,suì,,CJK-B,23A61]
 𣩢	[一夕大...小,FLYN,Fi-Lxi-Yda-Nxa,liào,,CJK-B,23A62]
-𣩣	[一夕艹...木,FLQX,Fi-Lxi-Qi-Xu,,,CJK-B,23A63]
+𣩣	[一夕艹...朩,FLQX,Fi-Lxi-Qi-Xu,,,CJK-B,23A63]
 𣩤	[一夕一...心,FLFM,Fi-Lxi-Fi-Mxi,,,CJK-B,23A64]
 𣩥	[一夕罒貝,FLRN,Fi-Lxi-Rwa-Nbe,,,CJK-B,23A65]
 𣩦	[一夕土...兀,FLSN,Fi-Lxi-Su-Nwu,,,CJK-B,23A66]
@@ -76089,7 +76089,7 @@ columns:
 𦯤	[屮屮...丨,JcJK,Jca-Jca-Ki,qiāng,,CJK-B,26BE4]
 𦯥	[屮屮...彑,JcJF,Jca-Jca-Fo,,,CJK-B,26BE5]
 𦯦	[屮屮...儿,JcJP,Jca-Jca-Pe,,,CJK-B,26BE6]
-𦯧	[艹七丶木,QMTX,Qi-Mi-Tu-Xu,,,CJK-B,26BE7]
+𦯧	[艹亠厶朩,QJGX,Qi-Jo-Gi-Xu,,,CJK-B,26BE7]
 𦯨	[艹厶十廾,QGLQ,Qi-Gi-Li-Qi,,,CJK-B,26BE8]
 𦯩	[艹厶厶夊,QGGJ,Qi-Gi-Gi-Jvi,,,CJK-B,26BE9]
 𦯪	[艹木勹丶,QXPT,Qi-Xu-Pa-Tu,xiào,,CJK-B,26BEA]
@@ -84074,7 +84074,7 @@ columns:
 𨬕	[金古土{南心},CLSR,Ci-Lgu-Su-Ro,gū,,CJK-B,28B15]
 𨬖	[金尸子...子,CMHH,Ci-Msi-Hvi-Hvi,chán,,CJK-B,28B16]
 𨬗	[金彡頁,CKFy,Ci-Ka-Fye,xū,,CJK-B,28B17]
-𨬘	[金艹七...木,CQMX,Ci-Qi-Mi-Xu,,,CJK-B,28B18]
+𨬘	[金艹亠...朩,CQJX,Ci-Qi-Jo-Xu,,,CJK-B,28B18]
 𨬙	[金亠丷...口,CJCD,Ci-Jo-Ca-Do,,,CJK-B,28B19]
 𨬚	[金业丷...八,CRCL,Ci-Rye-Ca-La,zhǐ,,CJK-B,28B1A]
 𨬛	[艹水水金,QVVC,Qi-Vi-Vi-Ci,,,CJK-B,28B1B]
@@ -85099,7 +85099,7 @@ columns:
 𨼖	[阝月月月,GLLL,Gu-Le-Le-Le,,,CJK-B,28F16]
 𨼗	[阝日日日,GHHH,Gu-Hri-Hri-Hri,,,CJK-B,28F17]
 𨼘	[阝丆月...几,GFLK,Gu-Fa-Le-Kji,,,CJK-B,28F18]
-𨼙	[阝艹七...木,GQMX,Gu-Qi-Mi-Xu,,,CJK-B,28F19]
+𨼙	[阝艹亠...朩,GQJX,Gu-Qi-Jo-Xu,,,CJK-B,28F19]
 𨼚	[阝非心,GYMx,Gu-Yfe-Mxi,,,CJK-B,28F1A]
 𨼛	[阝丶ᅲ...丁,GTCH,Gu-Tu-Ci-Hdi,,,CJK-B,28F1B]
 𨼜	[阝艹夊生,GQJJ,Gu-Qi-Jvi-Je,,,CJK-B,28F1C]

@@ -1,11 +1,11 @@
 # encoding: utf-8
 #
-# 宇浩·靈明
-# 版本: 20261024
+# 靈明
+# 版本: 20261121
 #
 ---
 name: "yuling"
-version: "20261024"
+version: "20261121"
 sort: original
 import_tables:
   # 以下是灵明自定义码
@@ -20,16 +20,12 @@ import_tables:
   - yuhao/yuhao.private
   # 以下是字根提示
   - yuhao/yuling.roots
-  # 旧版取码规则的词库
-  # - yuhao/yuling.words_legacy
-  # 取末根词库
-  # - yuhao/yuling_sc.lastroot.words
-  # 以下是全碼詞庫
-  - yuhao/yuling_sc.words 
-  # - yuhao/yuling_tc.words
   # 以下是宇浩極簡千詞詞庫
   - yuhao/yuling_sc.words_essence
   # - yuhao/yuling.words_essence
+  # 以下是全碼詞庫
+  - yuhao/yuling_sc.words
+  # - yuhao/yuling_tc.words
   # 以下是低優先級用户自定义詞庫
   - yuhao/yuhao.extended
   # 以下是符號

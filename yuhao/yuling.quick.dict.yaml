@@ -1,7 +1,7 @@
 # encoding: utf-8
 ---
 name: "yuling.quick"
-version: "20261024"
+version: "20261121"
 sort: original
 columns:
   - text
@@ -409,7 +409,7 @@ columns:
 绀	cqr
 鐶	crf
 𨭎	csd
-鑥	csh
+鍺	csh
 𬘬	csl
 𬙊	css
 鉊	cvd
@@ -691,7 +691,7 @@ columns:
 嵋	ssm
 崙	ssn
 㠓	ssq
-崍	ssr
+巘	ssr
 櫫	sss
 嵊	ssw
 魢	syc

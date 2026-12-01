@@ -1,11 +1,11 @@
 # encoding: utf-8
 #
 # 靈明·句
-# 版本: 20261024
+# 版本: 20261121
 #
 ---
 name: "yuling_fluency"
-version: "20261024"
+version: "20261121"
 sort: by_weight
 vocabulary: yuhao.essay
 import_tables:

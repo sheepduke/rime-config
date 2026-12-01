@@ -1,7 +1,7 @@
 # encoding: utf-8
 ---
 name: "yuling.full"
-version: "20261024"
+version: "20261121"
 sort: original
 columns:
   - text
@@ -11235,6 +11235,7 @@ columns:
 𢼶	cqjv	0
 𨦿	cqjv	
 鑝	cqjw	0
+𨬘	cqjx	0
 𰐨	cqka	0
 𗅆	cqkb	0
 𗇁	cqkb	0
@@ -11292,7 +11293,6 @@ columns:
 𲞼	cqml	0
 𬫯	cqmw	0
 㤣	cqmx	0
-𨬘	cqmx	0
 𮢧	cqnb	0
 𨮤	cqnd	0
 鎝	cqnh	252
@@ -36215,13 +36215,13 @@ columns:
 𪽂	gqje	0
 𨼜	gqjj	0
 𰕇	gqjv	0
+𨼙	gqjx	0
 𨺌	gqki	0
 䧆	gqla	0
 𭘎	gqlc	0
 𬯡	gqlh	0
 𱀪	gqls	0
 𭚞	gqmj	0
-𨼙	gqmx	0
 𨻇	gqnh	0
 𨼲	gqnh	0
 𮥗	gqnx	0
@@ -83059,6 +83059,7 @@ columns:
 𦿪	qjgq	0
 𨚢	qjgu	
 蓬	qjgw	30823
+𦯧	qjgx	0
 𱿊	qjgx	0
 𦬾	qjgy	0
 𦽝	qjgy	0
@@ -84687,7 +84688,6 @@ columns:
 荩	qmtr	194
 荗	qmtu	0
 𦬨	qmtu	0
-𦯧	qmtx	0
 𮏌	qmty	0
 苆	qmva	0
 𰰲	qmvd	0
@@ -98792,6 +98792,7 @@ columns:
 𭏍	sqjk	0
 埖	sqjt	0
 𡓄	sqjw	0
+𡐽	sqjx	0
 㙋	sqki	0
 𠭐	sqkl	0
 塃	sqkp	0
@@ -98811,7 +98812,6 @@ columns:
 𲚊	sqlx	0
 𡎘	sqly	0
 𰊒	sqmg	0
-𡐽	sqmx	0
 𡒝	sqnd	0
 塔	sqnh	117838
 𡯉	sqo	0

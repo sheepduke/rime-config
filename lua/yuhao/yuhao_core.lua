@@ -23,6 +23,8 @@ Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International
 20250906: 增加 CJK 擴展 J 區的定義.
 20251220: 增加 `is_single_char` 函數, 檢查文本是否為單個字符 (考慮變體選擇器).
 20260126: 將棋類符號加入 CJK 區塊和泛 CJK 區塊的定義中.
+20260716: 增加函數判斷一個 Unicode 碼位是否爲延展字符.
+20261121: `is_single_char` 改用 `is_extending_codepoint` 判定, 收齊 U+FE00-FE0F.
 --------------------------------------------------------------------------------
 ]]
 
@@ -193,6 +195,18 @@ core.cjk_punc_blocks = { -- CJK 核心標點符號區塊
     { 0x0000, 0x007f },  -- ASCII 字符
 }
 
+--- 判斷一個 Unicode 碼位是否爲延展字符（變體選擇器、組合附加符號、零寬連接符）
+--- 延展字符附加在基礎字符之上, 對區塊歸屬透明: 基礎 CJK 字符加變體選擇器仍算 CJK.
+--- 與 candidate_filter.rs 中的 is_extending 保持一致.
+---@param cp integer
+---@return boolean
+local function is_extending_codepoint(cp)
+    return (cp >= 0x0300 and cp <= 0x036F)    -- 組合附加符號
+        or (cp >= 0xFE00 and cp <= 0xFE0F)    -- 變體選擇器
+        or (cp >= 0xE0100 and cp <= 0xE01EF)  -- 變體選擇器補充
+        or cp == 0x200D                        -- 零寬連接符
+end
+
 --- 判斷一個字符是不是在一組 Unicode 區位中
 ---@param unicode_of_char integer
 ---@param unicode_blocks table
@@ -207,13 +221,16 @@ function core.char_is_in_unicode_blocks(unicode_of_char, unicode_blocks)
 end
 
 --- 判斷一個字符串的所有字符是否都在一組 Unicode 區位中
+--- 延展字符（變體選擇器等）會被忽略, 以基礎字符的碼位進行判斷.
 ---@param text string
 ---@param unicode_blocks table
 ---@return boolean
 function core.string_is_in_unicode_blocks(text, unicode_blocks)
     for p, unicode_of_char in utf8.codes(text) do
-        if not core.char_is_in_unicode_blocks(unicode_of_char, unicode_blocks) then
-            return false
+        if not is_extending_codepoint(unicode_of_char) then
+            if not core.char_is_in_unicode_blocks(unicode_of_char, unicode_blocks) then
+                return false
+            end
         end
     end
     return true
@@ -248,27 +265,23 @@ function core.string_starts_with(text, start)
     return text:sub(1, #start) == start
 end
 
----檢查文本是否為單個字符 (考慮變體選擇器)
----變體選擇器 (Variation Selector) 是特殊的 Unicode 字符 (U+E0100-U+E01EF),
----用於選擇同一字符的不同變體形式. 此函數將帶有變體選擇器的字符視為單字符.
+---檢查文本是否為單個字符 (考慮延展碼位)
+---延展碼位 (變體選擇器、組合附加符號、零寬連接符) 不計入字數,
+---所以「一個基礎字符 ＋ 任意個延展碼位」視為單字符.
+---判準與 `is_extending_codepoint` 同一份, 不要在這裏另寫一套範圍.
 ---@param text string
 ---@return boolean
 function core.is_single_char(text)
-    local text_len = utf8.len(text)
-    if text_len == 1 then
-        return true
-    elseif text_len == 2 then
-        -- 檢查第 2 個字符是否為變體選擇器（U+E0100 - U+E01EF）
-        local chars = {}
-        for pos, code in utf8.codes(text) do
-            chars[#chars + 1] = utf8.char(code)
-        end
-        if chars[2] then
-            local codepoint = utf8.codepoint(chars[2])
-            return codepoint >= 0xE0100 and codepoint <= 0xE01EF
+    local base_count = 0
+    for _, code in utf8.codes(text) do
+        if not is_extending_codepoint(code) then
+            base_count = base_count + 1
+            if base_count > 1 then
+                return false
+            end
         end
     end
-    return false
+    return base_count == 1
 end
 
 ---通過 unicode 編碼輸入字符 @lost-melody

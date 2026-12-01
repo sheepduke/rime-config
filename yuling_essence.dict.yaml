@@ -1,11 +1,11 @@
 # encoding: utf-8
 #
 # 靈明·真
-# 版本: 20261024
+# 版本: 20261121
 #
 ---
 name: "yuling_essence"
-version: "20261024"
+version: "20261121"
 sort: original
 import_tables:
   # 以下是簡碼字詞，韻碼上屏

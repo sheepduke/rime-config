@@ -4,7 +4,7 @@
 # 靈明·全漢字拆分表·臺灣字形
 # 官方拆分表
 # 朱宇浩 發明
-# 版本 20261024
+# 版本 20261121
 
 # 介紹：
 # 本拆分表包含CJK基本區、CJK擴展A至H區、部首區、兼容區、筆畫區所有漢字的全漢字拆分。
@@ -21,7 +21,7 @@
 
 ---
 name: "yuling_chaifen_tw"
-version: 20261024
+version: 20261121
 sort: original
 columns:
   - text
@@ -53647,7 +53647,7 @@ columns:
 𡐺	[土艹勹缶,SQPK,,,CJK-B,2143A]
 𡐻	[土矢口日,SKDH,,,CJK-B,2143B]
 𡐼	[爪火火土,MPPS,,,CJK-B,2143C]
-𡐽	[土艹七...木,SQMX,,,CJK-B,2143D]
+𡐽	[土艹亠...朩,SQJX,,,CJK-B,2143D]
 𡐾	[土扌日...龰,STHL,,,CJK-B,2143E]
 𡐿	[土土{南心}辶,SSRW,dā_da,,CJK-B,2143F]
 𡑀	[乂乂木...土,BBXS,yě_shù,,CJK-B,21440]
@@ -63413,7 +63413,7 @@ columns:
 𣩠	[一夕其斤,FLQD,sì,,CJK-B,23A60]
 𣩡	[一夕冂...又,FLLQ,suì,,CJK-B,23A61]
 𣩢	[一夕大...小,FLYN,liào,,CJK-B,23A62]
-𣩣	[一夕艹...木,FLQX,,,CJK-B,23A63]
+𣩣	[一夕艹...朩,FLQX,,,CJK-B,23A63]
 𣩤	[一夕一...心,FLFM,,,CJK-B,23A64]
 𣩥	[一夕罒貝,FLRN,,,CJK-B,23A65]
 𣩦	[一夕土...兀,FLSN,,,CJK-B,23A66]
@@ -76089,7 +76089,7 @@ columns:
 𦯤	[屮屮...丨,JcJK,qiāng,,CJK-B,26BE4]
 𦯥	[屮屮...彑,JcJF,,,CJK-B,26BE5]
 𦯦	[屮屮...儿,JcJP,,,CJK-B,26BE6]
-𦯧	[艹七丶木,QMTX,,,CJK-B,26BE7]
+𦯧	[艹亠厶朩,QJGX,,,CJK-B,26BE7]
 𦯨	[艹厶十廾,QGLQ,,,CJK-B,26BE8]
 𦯩	[艹厶厶夊,QGGJ,,,CJK-B,26BE9]
 𦯪	[艹木勹丶,QXPT,xiào,,CJK-B,26BEA]
@@ -84074,7 +84074,7 @@ columns:
 𨬕	[金古土{南心},CLSR,gū,,CJK-B,28B15]
 𨬖	[金尸子...子,CMHH,chán,,CJK-B,28B16]
 𨬗	[金彡頁,CKFy,xū,,CJK-B,28B17]
-𨬘	[金艹七...木,CQMX,,,CJK-B,28B18]
+𨬘	[金艹亠...朩,CQJX,,,CJK-B,28B18]
 𨬙	[金亠丷...口,CJCD,,,CJK-B,28B19]
 𨬚	[金业丷...八,CRCL,zhǐ,,CJK-B,28B1A]
 𨬛	[艹水水金,QVVC,,,CJK-B,28B1B]
@@ -85099,7 +85099,7 @@ columns:
 𨼖	[阝月月月,GLLL,,,CJK-B,28F16]
 𨼗	[阝日日日,GHHH,,,CJK-B,28F17]
 𨼘	[阝丆月...几,GFLK,,,CJK-B,28F18]
-𨼙	[阝艹七...木,GQMX,,,CJK-B,28F19]
+𨼙	[阝艹亠...朩,GQJX,,,CJK-B,28F19]
 𨼚	[阝非心,GYMx,,,CJK-B,28F1A]
 𨼛	[阝丶ᅲ...丁,GTCH,,,CJK-B,28F1B]
 𨼜	[阝艹夊生,GQJJ,,,CJK-B,28F1C]
